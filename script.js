@@ -104,5 +104,6 @@ document.querySelectorAll('footer').forEach(footer => {
   social.setAttribute('aria-label', 'Mạng xã hội và liên hệ');
   social.innerHTML = socialIcons.join('');
   const copyright = footer.querySelector('.copyright');
-  footer.insertBefore(social, copyright || null);
+  const parent = copyright?.parentElement || footer;
+  parent.insertBefore(social, copyright);
 });
