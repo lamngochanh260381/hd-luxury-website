@@ -4,7 +4,7 @@
 
 
 
-.business.khoi-thanh:after{background-image:url('assets/ky-ket-khoi-thanh-moi.jpg')!important}
+.business.khoi-thanh:after{background-image:url('assets/HD_LUXURY_PRIME_SA_BANG_MAU_TON_NGOI_PVC_ASA_BAO_HANH_15_NAM_2026.png')!important;background-position:right center!important}
 .business-split{grid-template-columns:1fr}.business.top-asia{order:-1}.business-split .business{min-height:560px}
 .intro .image-frame{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.intro .image-frame img{height:430px}@media(max-width:700px){.intro .image-frame{grid-template-columns:1fr}.intro .image-frame img{height:330px}}
 .footer-contact{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:18px 20px 0;color:#c5cfda;font-size:13px}.footer-contact a{color:#fff;text-decoration:none}.footer-contact a:hover{text-decoration:underline}.footer .copyright a{color:inherit}

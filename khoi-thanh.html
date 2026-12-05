@@ -32,9 +32,18 @@
     .roof-card figcaption span{display:block;font-size:12px;line-height:1.45;font-weight:500;color:#637083;margin-top:4px}
     .roof-card.wide{grid-column:span 2}
     .roof-card.wide img{aspect-ratio:16/8}
+    .lp-events-heading{max-width:820px;margin-bottom:32px}
+    .lp-events-heading h2{margin-top:12px}
+    .lp-event-gallery{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:18px;height:680px}
+    .lp-event-gallery figure{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;margin:0;border:1px solid #dfe5ea;border-radius:6px;overflow:hidden;background:#fff}
+    .lp-event-gallery .primary{grid-row:span 2}
+    .lp-event-gallery img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;background:#f6f8fa}
+    .lp-event-gallery figcaption{padding:14px 16px;color:#162231;font-size:13px;font-weight:600;line-height:1.5}
+    .lp-product-image img{height:auto;object-fit:contain}
     @media(max-width:850px){.roof-feature{grid-template-columns:1fr}.roof-feature-card img{min-height:330px}.roof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:560px){.roof-grid{grid-template-columns:1fr}.roof-card.wide{grid-column:auto}.roof-feature-copy{padding:28px}.roof-feature-copy h3{font-size:29px}}
     @media(max-width:650px){.media-grid{grid-template-columns:1fr}}
+    @media(max-width:850px){.lp-event-gallery{grid-template-columns:1fr;grid-template-rows:auto;height:auto}.lp-event-gallery .primary{grid-row:auto}.lp-event-gallery figure{grid-template-rows:auto auto}.lp-event-gallery img{height:auto;min-height:0;aspect-ratio:auto}}
   </style>
 </head>
 <body>
@@ -51,7 +60,17 @@
     <section>
       <div class="container intro-grid">
         <div><div class="eyebrow">TÔN NHỰA PVC/ASA CAO CẤP</div><h2>Thách thức mọi thời tiết.</h2><p class="lead">Hệ tôn nhựa ngói PVC/ASA được phát triển cho điều kiện khí hậu nóng ẩm: cách nhiệt tốt, chống tia UV, chống ăn mòn và giữ màu ổn định.</p><ul class="unit-list"><li>Chống nóng và giảm tiếng ồn</li><li>Kháng hóa chất, phù hợp vùng ven biển</li><li>Độ bền tham khảo 30–50 năm tùy theo dòng sản phẩm và điều kiện sử dụng</li><li>Bảo hành 10–20 năm tùy theo dòng sản phẩm</li></ul><p class="product-claim-note">Thời hạn bảo hành và độ bền được áp dụng theo từng dòng sản phẩm, điều kiện lắp đặt, môi trường sử dụng và chính sách tại thời điểm mua hàng.</p><a class="btn" href="lien-he.html?san-pham=pvc-asa#form">Nhận báo giá PVC/ASA</a></div>
-        <div class="image-frame"><img alt="Tôn nhựa PVC ASA Luxury Prime" src="assets/luxury-prime-asa-hero.jpg"></div>
+        <div class="image-frame lp-product-image"><img alt="Tôn nhựa PVC ASA Luxury Prime" src="assets/HD_LUXURY_PRIME_SA_BANG_MAU_TON_NGOI_PVC_ASA_BAO_HANH_15_NAM_2026.png"></div>
+      </div>
+    </section>
+    <section class="lp-events">
+      <div class="container">
+        <div class="lp-events-heading"><div class="eyebrow">LUXURY PRIME · HOẠT ĐỘNG VÀ GHI NHẬN</div><h2>HOẠT ĐỘNG THƯƠNG HIỆU VÀ GHI NHẬN LUXURY PRIME</h2></div>
+        <div class="lp-event-gallery">
+          <figure class="primary"><img loading="lazy" decoding="async" src="assets/pvc-luxury-prime/luxury-prime-trung-bay-san-pham.jpg" alt="Trưng bày các dòng sản phẩm tôn nhựa PVC/ASA LUXURY PRIME"><figcaption>HD LUXURY giới thiệu và trưng bày các mẫu tôn nhựa PVC/ASA LUXURY PRIME tại sự kiện. Hình ảnh ghi nhận các dòng sản phẩm, mẫu mã và hoạt động quảng bá thương hiệu.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="assets/pvc-luxury-prime/luxury-prime-su-kien-vinh-danh.jpg" alt="Đại diện Công ty Hạnh Dung tham gia sự kiện vinh danh"><figcaption>Đại diện Công ty TNHH Đầu tư và Thương mại Hạnh Dung tham dự chương trình, giao lưu và nhận ghi nhận tại sự kiện.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="assets/pvc-luxury-prime/luxury-prime-chung-nhan-giai-thuong.jpg" alt="Chứng nhận và giải thưởng của Công ty TNHH Đầu tư và Thương mại Hạnh Dung"><figcaption>Chứng nhận và cúp vinh danh được trao cho Công ty TNHH Đầu tư và Thương mại Hạnh Dung trong chương trình năm 2026.</figcaption></figure>
+        </div>
       </div>
     </section>
     <section class="roof-showcase">
